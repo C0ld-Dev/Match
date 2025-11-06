@@ -1,0 +1,23 @@
+:root {
+  --color-primary: #ff4785;
+  --color-secondary: #fef0f6; 
+  --color-dark: #1a1a1a; 
+  --color-light: #ffffff; 
+  --color-text-highlight: #ff4785;
+  --font-size-h1: 3.5rem;
+  --font-size-h2: 2.5rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-light); 
+  color: var(--color-dark);
+  font-family: 'Poppins', sans-serif; 
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
