@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import './Welcomepage.css'; 
+import './WelcomePage.css'; 
 import LogoImage from '../assets/Lg Match+.png'; 
 
 const NavBar = () => {
